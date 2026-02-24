@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HeifEncoder.Managed/HeifEncoder.Managed.csproj" />
+  <Project Path="HeifEncoder.NativeLib/HeifEncoder.NativeLib.csproj" />
+  <Project Path="HeifEncoder.Demo/HeifEncoder.Demo.csproj" />
+  <Project Path="HeifEncoder.SessionProbe/HeifEncoder.SessionProbe.csproj" />
+</Solution>
